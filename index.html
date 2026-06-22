@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="caixa">
+        <div class="topo">
+            <h1>Gerador de Senhas</h1>
+            <p>Monte uma senha rápida para usar em contas, cadastros ou testes.</p>
+        </div>
+
+        <section class="area-formulario">
+            <label for="tamanho">Quantidade de caracteres</label>
+            <div class="linha-tamanho">
+                <button id="menos" type="button">-</button>
+                <input type="number" id="tamanho" min="4" max="32" value="12">
+                <button id="mais" type="button">+</button>
+            </div>
+
+            <div class="opcoes">
+                <label><input type="checkbox" id="maiusculas" checked> Letras maiúsculas</label>
+                <label><input type="checkbox" id="minusculas" checked> Letras minúsculas</label>
+                <label><input type="checkbox" id="numeros" checked> Números</label>
+                <label><input type="checkbox" id="simbolos"> Símbolos</label>
+            </div>
+
+            <button class="botao-gerar" id="gerar" type="button">Gerar senha</button>
+        </section>
+
+        <section class="resultado">
+            <p class="label-resultado">Senha gerada:</p>
+            <div class="linha-resultado">
+                <input type="text" id="senha" readonly>
+                <button id="copiar" type="button">Copiar</button>
+            </div>
+
+            <div class="seguranca">
+                <div class="info-seguranca">
+                    <span>Segurança</span>
+                    <strong id="textoSeguranca">Boa</strong>
+                </div>
+                <div class="barra">
+                    <div id="barraSeguranca"></div>
+                </div>
+            </div>
+
+            <p id="aviso" class="aviso"></p>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
